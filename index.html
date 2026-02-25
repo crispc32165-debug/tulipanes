@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sinfonía de Tulipanes | Simulator 3D</title>
+
+    <!-- Professional Meta Tags -->
+    <meta name="description" content="Una experiencia cinematográfica 3D de tulipanes diseñada para una linda mujer.">
+    <meta name="theme-color" content="#020408">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+
+<body>
+
+    <div id="canvas-container"></div>
+    <div class="vignette-fx"></div>
+
+    <div class="interface-layer">
+        <!-- Landing Overlay -->
+        <div class="landing-overlay" id="landing">
+            <h1>Tulipanes</h1>
+            <button class="btn-start" id="btn-start">Comenzar</button>
+        </div>
+
+        <!-- Mensaje Principal -->
+        <div class="romantic-message" id="romantic-msg">
+            Aquí tus lindos tulipanes 
+            <br>
+            para una linda mujer
+        </div>
+    </div>
+
+    <!-- Main Logic -->
+    <script src="experience.js"></script>
+</body>
+
+</html>
